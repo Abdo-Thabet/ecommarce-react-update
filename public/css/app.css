@@ -1,0 +1,9 @@
+html { scroll-behavior: smooth; }
+#root { min-height: 100vh; }
+.reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+.reveal.in { opacity: 1; transform: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+input[type=number]::-webkit-inner-spin-button { opacity: 1; }
+.size-\[18px\] { width: 18px; height: 18px; }
+
+html,body{overflow-x:hidden}
